@@ -1,0 +1,13 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "mockUSDC": "0xb55D15851f0a4DFA3C0639bb9d2b7fDf2a989197",
+  "freelanceEscrow": "0x1b46719836731029C92e6edAD070800B94A82a97",
+  "feeRecipient": "0x9E932C17ad01fd740ED61e653721831c4CEDb719",
+  "feeBps": 250,
+  "deployer": "0x9E932C17ad01fd740ED61e653721831c4CEDb719",
+  "explorer": {
+    "mockUSDC": "https://sepolia.etherscan.io/address/0xb55D15851f0a4DFA3C0639bb9d2b7fDf2a989197",
+    "freelanceEscrow": "https://sepolia.etherscan.io/address/0x1b46719836731029C92e6edAD070800B94A82a97"
+  }
+}

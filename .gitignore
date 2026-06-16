@@ -1,0 +1,25 @@
+.DS_Store
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Node/Vite
+node_modules/
+dist/
+coverage/
+npm-debug.log*
+
+# Cloudflare local state
+.wrangler/
+
+# Foundry build artifacts
+cache/
+out/
+broadcast/
+
+# Editor/local files
+.idea/
+.vscode/
+*.swp

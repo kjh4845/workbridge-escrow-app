@@ -1,0 +1,16 @@
+name = "workbridge"
+compatibility_date = "2026-05-26"
+pages_build_output_dir = "dist"
+
+[vars]
+CHAIN_ID = "11155111"
+ESCROW_ADDRESS = "0x1b46719836731029C92e6edAD070800B94A82a97"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "workbridge"
+database_id = "replace-with-cloudflare-d1-database-id"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "replace-with-cloudflare-r2-bucket"
